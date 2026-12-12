@@ -10,7 +10,7 @@ const portfolioMarkup = {
 };
 import {initLegacy} from "../lib/legacy";
 
-const nodes=[{id:"about",name:"Identity",sub:"My story",lat:.32,lon:0},{id:"projects",name:"Projects",sub:"Lab evidence",lat:.05,lon:1.58},{id:"skills",name:"Capabilities",sub:"Technical skills",lat:-.55,lon:2.8},{id:"experience",name:"Journey",sub:"Education & experience",lat:.55,lon:4.1},{id:"resume",name:"Résumé",sub:"View or download",lat:-.28,lon:3.7},{id:"contact",name:"Connect",sub:"Get in touch",lat:-.55,lon:5.1}];
+const nodes=[{id:"about",name:"Identity",sub:"My story",lat:.32,lon:0},{id:"projects",name:"Projects",sub:"Lab evidence",lat:.05,lon:1.58},{id:"skills",name:"Capabilities",sub:"Technical skills",lat:-.55,lon:2.8},{id:"experience",name:"Journey",sub:"Education & experience",lat:.55,lon:4.1},{id:"resume",name:"Resume",sub:"View or download",lat:-.28,lon:3.7},{id:"contact",name:"Connect",sub:"Get in touch",lat:-.55,lon:5.1}];
 const portrait="https://raw.githubusercontent.com/Henok-A-M/Henok-A-M/main/assets/henok_clear_highres_85.webp";
 type V=[number,number,number];
 const point=(lat:number,lon:number):V=>[Math.cos(lat)*Math.sin(lon),Math.sin(lat),Math.cos(lat)*Math.cos(lon)];
