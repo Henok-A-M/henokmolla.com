@@ -125,13 +125,16 @@
   },
   {
     "folder": "active-directory",
-    "title": "Active Directory and Windows Server Labs",
-    "desc": "Year Up United labs",
+    "title": "Active Directory Access and Windows Server Administration",
+    "desc": "Year Up United labs covering account access, domain troubleshooting, file shares, and storage.",
     "tags": [
       "Active Directory",
       "Windows Server 2022",
       "PowerShell",
-      "Group Policy"
+      "Group Policy",
+      "DNS",
+      "File shares",
+      "Storage"
     ]
   }
 ]
