@@ -8,7 +8,7 @@ export function initLegacy(root:HTMLElement):()=>void{
   all<HTMLButtonElement>("[data-project]").forEach(btn=>btn.addEventListener("click",()=>{
     const i=Number(btn.dataset.project),p=projects[i];if(!p)return;
     all<HTMLButtonElement>("[data-project]").forEach(b=>{const selected=b===btn;b.classList.toggle("active",selected);b.setAttribute("aria-pressed",String(selected));});
-    const name=(p.folder==="vlan-segmentation"||p.folder==="active-directory")?p.folder:"other";
+    const name=["vlan-segmentation","active-directory","wireshark-analysis","enterprise-network"].includes(p.folder)?p.folder:"other";
     panels.forEach(panel=>{
       const selected=panel.dataset.panel===name;panel.hidden=!selected;
       if(selected){panel.classList.remove("panel-arrive");void panel.offsetWidth;panel.classList.add("panel-arrive");}
@@ -21,7 +21,7 @@ export function initLegacy(root:HTMLElement):()=>void{
       if(tags)tags.replaceChildren(...p.tags.map(tag=>{const span=document.createElement("span");span.className="filetag";span.textContent=tag;return span;}));
     }
     const details=root.querySelector<HTMLDetailsElement>("#panel-"+name+" details");
-    if(details)details.open=true;
+    if(details&&name!=="enterprise-network")details.open=true;
   },{signal}));
   const vlanInfo:Record<string,string>={
     all:"All six computers and both switches are shown. Select a VLAN to explore an example logical group.",

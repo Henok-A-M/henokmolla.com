@@ -5,8 +5,8 @@ import captureImage from "../../assets/images/image(6)(1).png?url";
 
 const portfolioMarkup = {
   __html: legacy
-    .replace('src="assets/images/image(5)(1).png"', `src="${scenarioImage}"`)
-    .replace('src="assets/images/image(6)(1).png"', `src="${captureImage}"`),
+     .split('src="assets/images/image(5)(1).png"').join(`src="${scenarioImage}"`)
+     .split('src="assets/images/image(6)(1).png"').join(`src="${captureImage}"`),
 };
 import {initLegacy} from "../lib/legacy";
 

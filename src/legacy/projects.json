@@ -15,7 +15,7 @@
   {
     "folder": "wireshark-analysis",
     "title": "Wireshark Security Analysis",
-    "desc": "Analyzed TCP connections, IP communication, and packet behavior in controlled C2 and simulated DDoS security labs. The displayed screenshots document the C2 exercise.",
+    "desc": "Captured about 19,000 packets in a controlled lab and analyzed TCP connections in Wireshark.",
     "tags": [
       "Wireshark",
       "TCP/IP",
@@ -135,6 +135,18 @@
       "DNS",
       "File shares",
       "Storage"
+    ]
+  },
+  {
+    "folder": "enterprise-network",
+    "title": "Multi State Enterprise Network",
+    "desc": "Cisco Packet Tracer build in progress. Washington OSPF and VLAN 10 STP failover verified.",
+    "tags": [
+      "Cisco Packet Tracer",
+      "OSPF",
+      "STP",
+      "VLANs",
+      "In Progress"
     ]
   }
 ]
