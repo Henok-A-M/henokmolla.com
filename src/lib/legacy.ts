@@ -8,7 +8,7 @@ export function initLegacy(root:HTMLElement):()=>void{
   all<HTMLButtonElement>("[data-project]").forEach(btn=>btn.addEventListener("click",()=>{
     const i=Number(btn.dataset.project),p=projects[i];if(!p)return;
     all<HTMLButtonElement>("[data-project]").forEach(b=>{const selected=b===btn;b.classList.toggle("active",selected);b.setAttribute("aria-pressed",String(selected));});
-    const name=(p.folder==="vlan-segmentation"||p.folder==="wireshark-analysis")?p.folder:"other";
+    const name=(p.folder==="vlan-segmentation"||p.folder==="active-directory")?p.folder:"other";
     panels.forEach(panel=>{
       const selected=panel.dataset.panel===name;panel.hidden=!selected;
       if(selected){panel.classList.remove("panel-arrive");void panel.offsetWidth;panel.classList.add("panel-arrive");}

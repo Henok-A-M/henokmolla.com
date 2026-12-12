@@ -1,12 +1,15 @@
 [
   {
     "folder": "vlan-segmentation",
-    "title": "VLAN Network Segmentation",
-    "desc": "Created VLANs 10, 20, and 30 in Cisco Packet Tracer and practiced switch configuration. Access-port assignments and network isolation are not yet verified by the saved screenshots.",
+    "title": "Network Segmentation and Troubleshooting",
+    "desc": "VLAN separation, failover testing, and Wireshark traffic analysis in three separate lab exercises.",
     "tags": [
       "Cisco Packet Tracer",
       "VLANs",
-      "Network Segmentation"
+      "Wireshark",
+      "TCP/IP",
+      "Network troubleshooting",
+      "Failover"
     ]
   },
   {
@@ -118,6 +121,17 @@
     "tags": [
       "Planned",
       "Future Project"
+    ]
+  },
+  {
+    "folder": "active-directory",
+    "title": "Active Directory and Windows Server Labs",
+    "desc": "Year Up United labs",
+    "tags": [
+      "Active Directory",
+      "Windows Server 2022",
+      "PowerShell",
+      "Group Policy"
     ]
   }
 ]
